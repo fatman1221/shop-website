@@ -13,6 +13,7 @@ export interface IpProductCategory {
 export const ipProductCategories: IpProductCategory[] = [
   { id: 'apparel', name: 'Apparel' },
   { id: 'board-games', name: 'Board Games' },
+  { id: 'canvas-bags', name: 'Canvas Bags' },
   { id: 'collectibles', name: 'Collectibles' },
   { id: 'figures-statues', name: 'Figures & Statues' },
   { id: 'lifestyle-daily-goods', name: 'Lifestyle & Daily Goods' },
@@ -44,6 +45,42 @@ export const ipProducts: IpProduct[] = [
     name: 'Card Game Box Set',
     categoryId: 'board-games',
     image: '/images/product/Board Games 桌游/Card Game Box Set 卡牌桌游套盒.jpg',
+  },
+  {
+    id: 'canvas-coffee-cup-sleeve',
+    name: 'Canvas Coffee Cup Sleeve',
+    categoryId: 'canvas-bags',
+    image: '/images/product/Canvas Bags 帆布包/Canvas Coffee Cup Sleeve 帆布咖啡杯套.png',
+  },
+  {
+    id: 'canvas-drawstring-bag',
+    name: 'Canvas Drawstring Bag',
+    categoryId: 'canvas-bags',
+    image: '/images/product/Canvas Bags 帆布包/Canvas Drawstring Bag 帆布抽绳袋.png',
+  },
+  {
+    id: 'classic-canvas-bag',
+    name: 'Classic Canvas Bag',
+    categoryId: 'canvas-bags',
+    image: '/images/product/Canvas Bags 帆布包/Classic Canvas Bag 经典帆布包.png',
+  },
+  {
+    id: 'food-grade-canvas-bread-bag',
+    name: 'Food-Grade Canvas Bread Bag',
+    categoryId: 'canvas-bags',
+    image: '/images/product/Canvas Bags 帆布包/Food-Grade Canvas Bread Bag 食品级帆布面包袋.png',
+  },
+  {
+    id: 'shopping-bag',
+    name: 'Shopping Bag',
+    categoryId: 'canvas-bags',
+    image: '/images/product/Canvas Bags 帆布包/Shopping Bag 购物袋.jpg',
+  },
+  {
+    id: 'shopping-tote-bag',
+    name: 'Shopping Tote Bag',
+    categoryId: 'canvas-bags',
+    image: '/images/product/Canvas Bags 帆布包/Shopping Tote Bag 购物托特包.png',
   },
   {
     id: 'poker',
