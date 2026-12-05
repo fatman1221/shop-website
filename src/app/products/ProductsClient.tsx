@@ -83,12 +83,12 @@ export default function ProductsClient() {
                 key={product.id}
                 className="group overflow-hidden rounded-lg border border-gray-200 bg-white transition-shadow hover:shadow-md"
               >
-                <div className="relative aspect-[4/3] overflow-hidden bg-white">
+                <div className="relative aspect-square overflow-hidden bg-white">
                   <Image
                     src={product.image}
                     alt={product.name}
                     fill
-                    className="object-cover object-center transition-transform duration-300 group-hover:scale-[1.02]"
+                    className="object-contain object-center p-4 transition-transform duration-300 group-hover:scale-[1.02]"
                     sizes="(max-width: 640px) 100vw, (max-width: 1280px) 50vw, 33vw"
                   />
                 </div>
